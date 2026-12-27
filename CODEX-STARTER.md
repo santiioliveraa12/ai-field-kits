@@ -1,4 +1,4 @@
-# Codex Under Control · Free Starter
+# Agent Workflow Kit · Free Starter
 **Make your next agent-assisted task easier to scope, verify and resume.**
 
 A small, free, independent starter kit for people working with Codex or other coding agents. This demo contains practical text templates, not a plugin that controls your plan, credits or hardware.
@@ -14,7 +14,7 @@ A small, free, independent starter kit for people working with Codex or other co
 You can use the free starter on its own. No dependencies, new permission grants, external API key or paid add-on is required by these materials. Access to your chosen coding agent itself may require an account or subscription.
 
 ### What is in the expanded paid toolkit?
-[**Codex Under Control — full edition**](https://santiiolivera.gumroad.com/l/codex-under-control) includes a four-mode portable Agent Skill, an optional local Python preflight helper, a bilingual field guide, more task and handoff templates, reproducible checker tests and a paired evaluation workflow. The free starter does not include those files.
+[**Agent Workflow Kit — full edition**](https://santiiolivera.gumroad.com/l/codex-under-control) includes a four-mode portable Agent Skill, an optional local Python preflight helper, a bilingual field guide, more task and handoff templates, reproducible checker tests and a paired evaluation workflow. The free starter does not include those files.
 
 ## Español · Empezá en 5 minutos
 
@@ -27,7 +27,7 @@ You can use the free starter on its own. No dependencies, new permission grants,
 El material gratuito funciona por sí solo. No requiere dependencias, permisos nuevos, claves API ni productos adicionales pagos. El agente que elijas puede tener costos o requisitos propios.
 
 ### ¿Qué ofrece la edición completa?
-[**Codex Under Control — edición completa**](https://santiiolivera.gumroad.com/l/codex-under-control) agrega una Agent Skill portátil de cuatro modos, un verificador local opcional en Python, una guía bilingüe, más plantillas de tareas y continuidad, pruebas reproducibles del verificador y un método de evaluación por pares. Esos archivos no forman parte de esta demostración.
+[**Agent Workflow Kit — edición completa**](https://santiiolivera.gumroad.com/l/codex-under-control) agrega una Agent Skill portátil de cuatro modos, un verificador local opcional en Python, una guía bilingüe, más plantillas de tareas y continuidad, pruebas reproducibles del verificador y un método de evaluación por pares. Esos archivos no forman parte de esta demostración.
 
 ## Limits / Límites
 These written instructions do not enforce permissions, verify future usage or guarantee lower credit consumption. Keep native sandbox and approval controls active. Adapt to the actual task and version of your client. No performance or savings claims are made here.
