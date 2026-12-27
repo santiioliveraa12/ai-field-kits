@@ -1,19 +1,22 @@
 # AI Field Kits
 
-**Practical bilingual demos for people working with AI agents and local creative tools.**  
+**Practical bilingual demos for people working with AI agents and local creative tools.**
 Recursos prácticos y gratuitos en inglés y español.
 
-## 01 — Codex Under Control
+## 01 — Agent Workflow Kit
 
-[Try the free starter](CODEX-STARTER.md): a project contract and a worked handoff exercise. Use it with your existing agent and native permissions.
+Organize agent work, define project boundaries, verify declared output paths and preserve context across sessions. Compatible with Codex; independent from OpenAI. / Organizá el trabajo, verificá destinos y conservá el contexto entre sesiones.
 
-[Complete kit · USD 12](https://santiiolivera.gumroad.com/l/codex-under-control) includes the portable skill, six templates, a path/disk-space checker and bilingual field guide.
+- [Try the free starter / Probá la demo gratuita](CODEX-STARTER.md): a project contract and a worked handoff exercise. Use it with your existing agent and native permissions.
+- [Full kit / Kit completo · USD 12](https://santiiolivera.gumroad.com/l/codex-under-control): portable skill, six templates, a path/disk-space checker and bilingual field guide. No guaranteed credit savings.
 
 ## 02 — Local AI Voice Studio
 
-[Read the voice experiment and setup notes](VOICE-DEMO.md) or [listen to the original synthetic sample](voice-demo.wav).
+Design a fictional voice, save a reference and generate narration locally with Qwen3-TTS on Windows. / Diseñá una voz ficticia y reutilizala para narrar tus guiones en tu propia computadora.
 
-The complete Windows production kit is [Local AI Voice Studio](https://santiiolivera.gumroad.com/l/local-ai-voice-studio).
+- [Free experiment and setup notes / Demo gratuita](VOICE-DEMO.md) and [original synthetic audio / Escuchá la muestra](voice-demo.wav).
+- [Watch the short tutorial / Mirá el tutorial breve](https://www.youtube.com/shorts/_uGay2nqlSo).
+- [Full Windows production kit / Kit completo · USD 19](https://santiiolivera.gumroad.com/l/local-ai-voice-studio). No paid voice API needed after downloading the models; hardware and any agent subscription are separate.
 
 ## About / Acerca de
 
